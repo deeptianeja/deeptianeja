@@ -1,16 +1,19 @@
-## Hi there 👋
+Deepti Aneja
+Cloud Computing | AWS | Generative AI | Python
 
-<!--
-**deeptianeja/deeptianeja** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cloud and Generative AI professional interested in building scalable cloud architectures and AI-powered applications.
 
-Here are some ideas to get you started:
+Technical Skills
+- AWS: S3, EC2, IAM, VPC, Bedrock
+- GenAI: RAG, embeddings, foundation models
+- Programming: Python
+- Tools: Git, GitHub, VS Code
+Featured Projects
+- AWS Bedrock RAG Document Assistant
+- AWS Serverless Application
+- AWS Highly Available Web Application
+Learning and Certifications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AWS Certified Cloud Practitioner	
+- AWS Certified AI Practitioner
+- AWS Solutions Architect Associate – preparation
